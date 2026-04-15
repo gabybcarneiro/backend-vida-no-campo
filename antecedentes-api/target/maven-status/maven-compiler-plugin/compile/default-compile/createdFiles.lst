@@ -1,0 +1,5 @@
+com/api/antecedentes/service/AntecedentesService.class
+com/api/antecedentes/controller/AntecedentesController.class
+com/api/antecedentes/model/RecordStatus.class
+com/api/antecedentes/dto/CriminalRecordResponse.class
+com/api/antecedentes/AntecedentesApplication.class
