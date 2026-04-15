@@ -1,0 +1,5 @@
+/app/antecedentes-api/src/main/java/com/api/antecedentes/model/RecordStatus.java
+/app/antecedentes-api/src/main/java/com/api/antecedentes/controller/AntecedentesController.java
+/app/antecedentes-api/src/main/java/com/api/antecedentes/dto/CriminalRecordResponse.java
+/app/antecedentes-api/src/main/java/com/api/antecedentes/AntecedentesApplication.java
+/app/antecedentes-api/src/main/java/com/api/antecedentes/service/AntecedentesService.java
